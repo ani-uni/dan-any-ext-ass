@@ -1,3 +1,5 @@
+# 上游 dan-any 已经更新至v3，ass已合入主仓库支持，不再分包
+
 # @dan-uni/dan-any-ext-ass
 
 `@dan-uni/dan-any-ext-ass` 是 `dan-any` 的 ASS 扩展，负责将弹幕数据生成 ASS 字幕文件，并提供与 `dan-any` 插件/适配器的集成点。
